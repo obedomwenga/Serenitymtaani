@@ -1,0 +1,8 @@
+{
+  "name": "Serenity Mtaani",
+  "description": "A digital sanctuary and cultural archive blending modern African youth culture, emotional storytelling, and streetwear identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
