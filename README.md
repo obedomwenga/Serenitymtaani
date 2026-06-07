@@ -1,20 +1,61 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Serenity Mtaani
 
-# Run and deploy your AI Studio app
+A digital sanctuary and cultural archive blending modern African youth culture, emotional storytelling, and streetwear identity.
 
-This contains everything you need to run your app locally.
+Serenity Mtaani is a cultural wellness organization using fashion, storytelling, creativity, and community to normalize conversations around emotional well-being.
 
-View your app in AI Studio: https://ai.studio/apps/feb73c9c-f426-4294-9e0f-beab4e176e3b
+## Features
+
+- **Home** — Cinematic landing experience with the core mission: *Healing happens together.*
+- **About** — The story behind Serenity Mtaani and its purpose
+- **Stories** — Emotional storytelling and lived experiences
+- **Community** — Connection, gatherings, and collective healing
+- **Journal** — Reflections, documentation, and creative writing
+- **Media** — Visual and cultural content
+- **Wear** — Streetwear and capsule collections
+- **Support** — Ways to contribute and get involved
+
+## Tech Stack
+
+- React 19 + TypeScript
+- Vite
+- Tailwind CSS 4
+- Motion (animations)
+- React Router
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Copy `.env.example` to `.env.local` and set your `GEMINI_API_KEY` (required for AI features):
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+   The app runs at [http://localhost:3000](http://localhost:3000).
+
+## Scripts
+
+| Command         | Description              |
+| --------------- | ------------------------ |
+| `npm run dev`   | Start dev server         |
+| `npm run build` | Production build         |
+| `npm run preview` | Preview production build |
+| `npm run lint`  | Type-check with TypeScript |
+
+## License
+
+Apache-2.0
